@@ -7,13 +7,17 @@
 	padding-bottom: 20px;
 }
 
+.wikidiv, .irdiv, .slovadiv {
+	width: 100%;
+}
+
 @media only screen and (min-width: 600px) {		
-	.wikidiv, .googlediv, .irdiv {
-		width: 33%;
+	.wikidiv, .irdiv, .slovadiv {
+		width: 33.33%;
 		padding: 0 10px;
 	}
 
-	.googleheader, .wikiheader, .irheader {
+	.wikiheader, .irheader, .slovaheader {
 		margin-top: 0;
 		height: 110px;
 		display: flex;
@@ -22,7 +26,7 @@
 	}
 }
 
-.weektitle, .googleheader, .wikiheader, .irheader {
+.weektitle, .wikiheader, .irheader, .slovaheader {
 	text-align: center;
 }
 
@@ -35,23 +39,39 @@
 	display: none;
 }
 
-.googleheader, .wikiheader, .irheader {
+.wikiheader, .irheader, .slovaheader {
 	margin-top: 25px;
 }
 
-.googlelead, .wikilead, .irlead {
+.wikilead, .irlead, .slovalead {
 	text-decoration: none;
 	margin-bottom: -2px;
 	font-variant: small-caps;
 	font-size: 0.9rem;
 }
 
-.googletitle, .wikititle, .irtitle {
+.wikititle, .irtitle, .slovatitle {
 	margin-top: 0;
 }
 
-.irimg, .googleimg, .wikiimg {
+.irimg, .wikichart {
 	width: 100%;
+}
+
+.slovacloud {
+	width: 100%;
+}
+
+.slovacloud svg {
+	display: block;
+}
+
+.slovacloud a, .slovacloud .slovo {
+	text-decoration: none;
+}
+
+.slovacloud a:hover .slovo {
+	text-decoration: underline;
 }
 
 .weektext {

@@ -1,2 +1,6 @@
 node_modules/
 .Rproj.user
+# cache R/slova.R (titulky z webu, rozbor UDPipe), dají se znovu vygenerovat
+data/clanky-titulky.csv
+data/clanky-slova.csv
+preview/
