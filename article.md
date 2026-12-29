@@ -1,6 +1,6 @@
 title: "Nejčtenější 2026: čtenáře zajímal Okamurův zákaz, dotace pro Agrofert, spor o Turka i KRNAP na Martiniku"
 perex: "Zpravodajský server iROZHLAS.cz přináší přehled lidí, témat a článků, které v každém z týdnů končícího roku upoutaly pozornost nejvyššího počtu čtenářů."
-coverimg: https://www.irozhlas.cz/sites/default/files/uploader/kolaz26_261222-102919_sam.png
+coverimg: https://www.irozhlas.cz/sites/default/files/uploader/kolaz26_261229-222420_pek.jpg
 coverimg_note: "Autor: archiv, koláž iROZHLAS.cz"
 styles: []
 libraries: [https://cdn.jsdelivr.net/npm/d3@7.9.2/dist/d3.min.js, https://cdn.jsdelivr.net/npm/@observablehq/plot@0.6.19/dist/plot.umd.min.js] #jquery, d3, highcharts, datatables
